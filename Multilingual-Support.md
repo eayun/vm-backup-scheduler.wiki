@@ -1,5 +1,22 @@
 # Description
+We are using the [jquery-localize v0.1.0](https://github.com/coderifous/jquery-localize) plugin by [coderifous](https://github.com/coderifous) to handle multiple languages in the plugin.
 
+The default language is English but if the default browser language is different and there is a `.json ` file for this language the plugin is going to replace the English words.
+
+#### Supported Languages
+
+* :gb: English _[Default]_
+* :cn: Chinese
+
+# How to translate the plugin
+
+1. Create a new `.json` file in `/vbsplugin-resources/`
+2. Name it `vbsplugin-localization-LANG.json` where LANG is the language code.
+3. Fill the file with all the labels and their translation.
+4. Enjoy your work
+
+
+## Label Names and Translations
 
 ## Main Tab
 | Label Name        | English                              | 中国                 |
@@ -26,28 +43,28 @@
 | tbody-weeklynoday | Weekly (no day specified)            | 按周（未指定任何一天）   |
 
 ## VM Tab
-| Label Name         | English          | 中国                              |
-|--------------------|------------------|-----------------------------------|
-| backup-title       | 备份              | Backup                            |
-| backup-enable      | 启用              | Enable                            |
-| type-title         | 备份策略          | Type                              |
-| type-incremental   | 增量备份（快照）    | Incremental (Snapshots)           |
-| type-full          | 完全备份（导出）    | Full (Export)                     |
-| schedule-title     | 时间计划          | Schedule                          |
-| schedule-intervals | 备份周期：         | Intervals:                        |
-| schedule-weekly    | 按周             | Weekly                            |
-| schedule-daily     | 按天             | Daily                             |
-| schedule-time      | 时间：            | Time:                             |
-| schedule-h         | 时               | h                                 |
-| schedule-m         | 分               | m                                 |
-| schedule-monday    | 星期一           | Monday                            |
-| schedule-tuesday   | 星期二           | Tuesday                           |
-| schedule-wednesday | 星期三           | Wednesday                         |
-| schedule-thursday  | 星期四           | Thursday                          |
-| schedule-friday    | 星期五           | Friday                            |
-| schedule-saturday  | 星期六           | Saturday                          |
-| schedule-sunday    | 星期日           | Sunday                            |
-| limits-title       | 备份限制          | Restriction                       |
-| limits-number      | 保留备份数：      | Number of backups to keep:        |
-| limits-time        | 保留备份天数：    | Delete backups older than (days): |
-| btn-save           | 保存更改         | Save Changes                      |
+| Label Name         | English                           | 中国             |
+|--------------------|-----------------------------------|-----------------|
+| backup-title       | Backup                            | 备份             |
+| backup-enable      | Enable                            | 启用             |
+| type-title         | Type                              | 备份策略         |
+| type-incremental   | Incremental (Snapshots)           | 增量备份（快照）   |
+| type-full          | Full (Export)                     | 完全备份（导出）   |
+| schedule-title     | Schedule                          | 时间计划         |
+| schedule-intervals | Intervals:                        | 备份周期：        |
+| schedule-weekly    | Weekly                            | 按周             |
+| schedule-daily     | Daily                             | 按天             |
+| schedule-time      | Time:                             | 时间：           |
+| schedule-h         | h                                 | 时              |
+| schedule-m         | m                                 | 分              |
+| schedule-monday    | Monday                            | 星期一           |
+| schedule-tuesday   | Tuesday                           | 星期二           |
+| schedule-wednesday | Wednesday                         | 星期三           |
+| schedule-thursday  | Thursday                          | 星期四           |
+| schedule-friday    | Friday                            | 星期五           |
+| schedule-saturday  | Saturday                          | 星期六           |
+| schedule-sunday    | Sunday                            | 星期日           |
+| limits-title       | Restriction                       | 备份限制          |
+| limits-number      | Number of backups to keep:        | 保留备份数：      |
+| limits-time        | Delete backups older than (days): | 保留备份天数：     |
+| btn-save           | Save Changes                      | 保存更改         |
