@@ -10,7 +10,7 @@ The translation is based on the default language of the browser.
 
 # How to translate the plugin
 
-1. Create a new `.json` file in `/vbsplugin-resources/` with the name `vbsplugin-localization-LANG.json` where `LANG` is the language code.
+1. Create a new `.json` file in `/vbsplugin-resources/` with the name `vbsplugin-localization-LANG.json` where `LANG` is the [language code](http://www-01.sil.org/iso639-3/codes.asp).
 2. Fill the file with all the labels and their translation.
 
 
