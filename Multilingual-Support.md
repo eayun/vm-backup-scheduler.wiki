@@ -1,7 +1,7 @@
 # Description
-We are using the [jquery-localize v0.1.0](https://github.com/coderifous/jquery-localize) plugin by [coderifous](https://github.com/coderifous) to handle multiple languages in the plugin.
+We are using the [jquery-localize v0.1.0](https://github.com/coderifous/jquery-localize) plugin by [coderifous](https://github.com/coderifous) to handle multiple languages in this plugin.
 
-The default language is English but if the default browser language is different and there is a `.json ` file for this language the plugin is going to replace the English words.
+The translation is based on the default language of the browser.
 
 #### Supported Languages
 
@@ -10,13 +10,12 @@ The default language is English but if the default browser language is different
 
 # How to translate the plugin
 
-1. Create a new `.json` file in `/vbsplugin-resources/`
-2. Name it `vbsplugin-localization-LANG.json` where LANG is the language code.
-3. Fill the file with all the labels and their translation.
-4. Enjoy your work
+1. Create a new `.json` file in `/vbsplugin-resources/` with the name `vbsplugin-localization-LANG.json` where `LANG` is the language code.
+2. Fill the file with all the labels and their translation.
 
 
-## Label Names and Translations
+
+# Label Names and Translations
 
 ## Main Tab
 | Label Name        | English                              | 中国                 |
