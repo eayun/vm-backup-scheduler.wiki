@@ -10,7 +10,7 @@
 - [Database Description](https://github.com/ovirt-china/vm-backup-scheduler/wiki/Database-Description) [TODO]
 - [Multilingual Support](https://github.com/ovirt-china/vm-backup-scheduler/wiki/Multilingual-Support)
 
-[Official Wiki Page (in Chinese)](http://ovirt-china.org/mediawiki/index.php/%E8%99%9A%E6%8B%9F%E6%9C%BA%E5%A4%87%E4%BB%BD)
+[Official Wiki Page](http://ovirt-china.org/mediawiki/index.php/%E8%99%9A%E6%8B%9F%E6%9C%BA%E5%A4%87%E4%BB%BD) (in Chinese)
 
 [Roadmap](https://github.com/ovirt-china/vm-backup-scheduler/milestones)
 
