@@ -1,3 +1,3 @@
 # Introduction
 
-This page describes how this plugin works.
+![](http://ovirt-china.org/mediawiki/images/2/26/FeatureRequest_BackupVM_Overview.png)
